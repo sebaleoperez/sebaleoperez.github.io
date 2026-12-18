@@ -12,3 +12,9 @@ Nueva edición de este evento de comunidad para latinoamérica donde estuve cola
 Si estás evaluando cómo incorporar IA de forma práctica en tu flujo de trabajo, este video muestra casos concretos y un enfoque bien aterrizado.
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/RILAaxma8c8" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+
+## Para seguir explorando
+
+Elegí una tarea concreta y describí su contexto. Revisá y probá cada sugerencia antes de integrarla al proyecto.
+
+Recurso relacionado: [GitHub Copilot](https://docs.github.com/copilot).

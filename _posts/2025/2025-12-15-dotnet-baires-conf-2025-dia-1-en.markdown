@@ -14,3 +14,9 @@ lang: en
 A tour of what matters most in .NET 10 for web development: what changes, what improves, and how it impacts existing projects.
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/KBFmVAEeaIc" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+
+## Keep exploring
+
+Review which parts of your application run on the server and in the browser. What would you change when upgrading?
+
+Related resource: [ASP.NET Core](https://learn.microsoft.com/aspnet/core/).

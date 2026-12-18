@@ -1,0 +1,18 @@
+---
+layout: main
+---
+{% assign topic = site.data.topics | where: 'id', page.topic | first %}
+<section class="home-section">
+  <p class="home-section-eyebrow" data-i18n-text data-label-es="Temas" data-label-en="Topics">Temas</p>
+  <h1 class="home-section-title">{{ topic.title | escape }}</h1>
+  <p class="home-section-lead" data-lang="es">{{ topic.es | escape }}</p>
+  <p class="home-section-lead" data-lang="en">{{ topic.en | escape }}</p>
+  <div class="archive-list">
+  {% for post in site.posts %}
+    {% assign matches_topic = false %}
+    {% for tag in post.tags %}{% if topic.tags contains tag %}{% assign matches_topic = true %}{% break %}{% endif %}{% endfor %}
+    {% if matches_topic %}<article class="archive-item" data-lang="{{ post.lang }}"><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%Y-%m-%d' }}</time><h2><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h2></article>{% endif %}
+  {% endfor %}
+  </div>
+  <p><a href="{{ '/topics/' | relative_url }}" data-i18n-text data-label-es="Ver todos los temas" data-label-en="View all topics">Ver todos los temas</a></p>
+</section>

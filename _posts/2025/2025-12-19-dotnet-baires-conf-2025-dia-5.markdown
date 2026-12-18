@@ -20,3 +20,9 @@ Cómo crear agentes que conectan datos, procesos y decisiones en tiempo real usa
 Live coding para crear un servidor MCP, probarlo con Copilot y publicarlo en Azure.
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/Z1kdoSZBISU" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+
+## Para seguir explorando
+
+Pensá qué herramientas y datos necesitaría un agente y qué permisos debería tener para usarlos.
+
+Recurso relacionado: [Model Context Protocol](https://modelcontextprotocol.io/).

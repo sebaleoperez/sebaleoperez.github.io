@@ -2,7 +2,7 @@
 layout: post
 title:  ".NET Conf Focus on MAUI: One Step Closer to Stability"
 date:   2022-08-12 00:00:00 -0300
-tags: [englsh,microsoft,mobile,development,.net,microsoft mvp,maui]
+tags: [english,microsoft,mobile,development,.net,microsoft mvp,maui]
 img: /posts/2022/08/net-maui-stable.png
 lang: en
 ---

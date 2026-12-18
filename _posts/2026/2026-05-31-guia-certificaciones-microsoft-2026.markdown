@@ -13,4 +13,10 @@ Es un buen punto de partida si querés revisar rutas de aprendizaje, identificar
 
 Si querés participar del sorteo por el libro de Pablito no te olvides de comentar el video !
 
+## Cómo aprovechar esta guía
+
+La charla es un punto de partida para elegir una ruta de aprendizaje según tu perfil y tus objetivos profesionales. Antes de decidirte por una certificación, identificá el rol que querés desarrollar, revisá los requisitos y contrastá el temario con tu experiencia práctica.
+
+Las certificaciones y sus requisitos cambian con el tiempo. Consultá el [catálogo oficial de Microsoft Learn](https://learn.microsoft.com/es-es/credentials/) para verificar las opciones y condiciones vigentes.
+
 <iframe width="560" height="315" src="https://www.youtube.com/embed/0KYbWgjP12E" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>

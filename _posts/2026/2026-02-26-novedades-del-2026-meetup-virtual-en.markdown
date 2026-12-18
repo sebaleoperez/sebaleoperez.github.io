@@ -12,3 +12,9 @@ At .NET Baires we kicked off the year with a virtual meetup to review the most r
 I recommend it if you want to organize priorities, keep up with the pace of releases, and focus on what really matters.
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/EDj3X6eiZNk" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+
+## Keep exploring
+
+Define the problem you want to solve and consider what data, tools, and quality criteria you need.
+
+Related resource: [Microsoft Learn · AI](https://learn.microsoft.com/ai/).

@@ -15,9 +15,9 @@ Un nuevo Microsoft Build pasó y trajo muchas novedades, pero lo realmente llama
 
 **Blazor WebAssembly:** .NET disponible para todo el stack de desarrollo web (frontend y backend).
 
-**Github Codespaces:** Podremos utilizar la IDE directamente desde los repositorios de Github.
+**GitHub Codespaces:** Podremos utilizar la IDE directamente desde los repositorios de GitHub.
 
-**Supercomputadoras:** Micosoft pisa fuerte en el mundo de las supercomputadoras en Azure acompañando esto de una alianza con OpenAI.
+**Supercomputadoras:** Microsoft pisa fuerte en el mundo de las supercomputadoras en Azure acompañando esto de una alianza con OpenAI.
 
 **C#9:** Nueva versión del lenguaje más usado en .NET. 
 
@@ -25,7 +25,7 @@ Un nuevo Microsoft Build pasó y trajo muchas novedades, pero lo realmente llama
 
 En conclusión, me pareció interesante la experiencia del evento online, aunque el hecho de que sea en un día de jornada laboral resultó un poco extenuante. Esa será una de las cosas que extrañaremos hasta que se vuelva la modalidad presencial. El broadcast funcionó muy bien y permitía pausar y seguir viendo lo cual me pareció muy cómodo para poder seguir el contenido sin perderme de nada.
 
-Del lado tecnológico, le veo un futuro muy sólido a .NET aunque creo que el camino va a ser muy extenso y arduo. Y no tengo dudas que el caminó irá llevando todo hacia la **Inteligencia Artificial y la supercomputación**.
+Del lado tecnológico, le veo un futuro muy sólido a .NET aunque creo que el camino va a ser muy extenso y arduo. Y no tengo dudas que el camino irá llevando todo hacia la **Inteligencia Artificial y la supercomputación**.
 
 Si querés saber más en detalle sobre los anuncios de cada día, te paso los post que hicimos con **Xablu**:
 

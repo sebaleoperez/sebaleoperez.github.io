@@ -1,0 +1,25 @@
+- id: dotnet
+  title: .NET
+  tags: [dotnet, .net, maui]
+  es: Desarrollo de aplicaciones, herramientas y novedades del ecosistema .NET.
+  en: Application development, tools and news from the .NET ecosystem.
+- id: azure
+  title: Azure
+  tags: [azure, cloud]
+  es: Arquitectura, servicios y seguridad en la nube.
+  en: Cloud architecture, services and security.
+- id: inteligencia-artificial
+  title: Inteligencia artificial / Artificial intelligence
+  tags: [ia, ai, openai, inteligencia artificial, mcp]
+  es: Agentes, modelos y aplicaciones de inteligencia artificial.
+  en: Agents, models and artificial intelligence applications.
+- id: github-copilot
+  title: GitHub Copilot
+  tags: [copilot]
+  es: Herramientas y prácticas de desarrollo asistido por IA.
+  en: Tools and practices for AI-assisted development.
+- id: blockchain
+  title: Blockchain y Web3
+  tags: [blockchain, web3, ethereum, bitcoin, solidity]
+  es: Blockchain, Ethereum, contratos inteligentes y aplicaciones descentralizadas.
+  en: Blockchain, Ethereum, smart contracts and decentralized applications.

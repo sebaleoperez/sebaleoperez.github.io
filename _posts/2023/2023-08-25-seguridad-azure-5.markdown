@@ -7,7 +7,7 @@ img: /posts/2023/08/governance.png
 lang: es
 ---
 
-Finalmente llegamos a la última entrega de conceptos básicos de seguridad sobre Azure. Hoy vamos a hablar de tres conceptos que no están relacionados directamente con lo tecnológico si no con el mundo en el que vivimos y sus reglas. Estos conceptos son Gobernanza, Riesgo y Cumplimiento (Compliance).
+Finalmente llegamos a la última entrega de conceptos básicos de seguridad sobre Azure. Hoy vamos a hablar de tres conceptos que no están relacionados directamente con lo tecnológico sino con el mundo en el que vivimos y sus reglas. Estos conceptos son Gobernanza, Riesgo y Cumplimiento (Compliance).
 
 ## Gobernanza
 
@@ -19,7 +19,7 @@ El manejo de riesgo es un proceso de identifiación, tratamiento y respuesta ant
 
 ## Cumplimiento (Compliance)
 
-Este término se refiere principalmente a las reglas o leyes que se deben de cumplir ya sea por el estado, pais o región en el que la organización opera, como así por tratados o acuerdos internacionales. Estas reglas no sólo definen cómo proceder si no que además define las sanciones ante el incumplimiento. Un ejemplo claro es el que habrán visto en los últimos años respecto al almacenamiento de datos de los usuarios en los sitios web, conocidos como las "cookies". Esto es un ejemplo de cumplimiento de una ley, en este caso de la Unión Europea.
+Este término se refiere principalmente a las reglas o leyes que se deben de cumplir ya sea por el estado, país o región en el que la organización opera, como así por tratados o acuerdos internacionales. Estas reglas no sólo definen cómo proceder sino que además define las sanciones ante el incumplimiento. Un ejemplo claro es el que habrán visto en los últimos años respecto al almacenamiento de datos de los usuarios en los sitios web, conocidos como las "cookies". Esto es un ejemplo de cumplimiento de una ley, en este caso de la Unión Europea.
 Algunos conceptos que pueden definir reglas de cumplimiento son el lugar de residencia de los datos (por ejemplo, dónde está el datacenter), el lugar de soveranía de los datos (por ejemplo, en qué región se solicitaron los datos) y por último la privacidad de los datos (según la región pueden existir diferencias en cómo tratar los datos personales).
 
 ## Conclusiones

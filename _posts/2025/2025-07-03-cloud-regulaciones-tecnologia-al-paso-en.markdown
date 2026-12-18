@@ -12,3 +12,9 @@ What happens when the cloud grows faster than the rules? In this episode we walk
 If you work in cloud or you’re evaluating a migration, this conversation gives you context and clear signals about what’s coming.
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/silKol6JUS0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+
+## Keep exploring
+
+Identify the data your project handles, where it is hosted, and the applicable security or compliance requirements.
+
+Related resource: [Microsoft Learn · Azure](https://learn.microsoft.com/azure/).

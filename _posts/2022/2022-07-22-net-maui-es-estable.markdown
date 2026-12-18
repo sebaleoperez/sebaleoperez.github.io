@@ -14,13 +14,13 @@ Si hablamos de Maui, lo primero que se me viene a la mente es un paisaje paradis
 <img src="https://devblogs.microsoft.com/dotnet/wp-content/uploads/sites/10/2020/05/maui-01-overview.png" width="600" height="400">
 > **.NET MAUI** se anunció en el evento **Microsoft Build 2020** y se esperaba una preview para fin de ese año.
 
-Finalmente la ansiada fecha llegó, **.NET Conf 2021** (donde tuve el agrado de [participar como orador](https://www.youtube.com/watch?v=ZvioCO48A40)) se desarrolló de manera increible y todo parecía marchar fantástico, pero algo faltaba. **No había versión estable de .NET MAUI.** Pero la buena noticia es que parecíamos estar cerca.
+Finalmente la ansiada fecha llegó, **.NET Conf 2021** (donde tuve el agrado de [participar como orador](https://www.youtube.com/watch?v=ZvioCO48A40)) se desarrolló de manera increíble y todo parecía marchar fantástico, pero algo faltaba. **No había versión estable de .NET MAUI.** Pero la buena noticia es que parecíamos estar cerca.
 
-Y así fue, a principios de 2022 aparecieron las primeras release candidates, y **en Mayo se anunción finalmente la versión GA**. Pero, ¿Qué es una versión GA? GA corresponde a General Availability = disponibilidad general, y en resumen es la etapa de lanzamiento de un software cuando ya se considera en una etapa productiva y con una difusión suficiente para que sea accesible a todo el mundo. Pero, ¿Es estable esta versión? Analicemos algunos puntos:
+Y así fue, a principios de 2022 aparecieron las primeras release candidates, y **en Mayo se anunció finalmente la versión GA**. Pero, ¿Qué es una versión GA? GA corresponde a General Availability = disponibilidad general, y en resumen es la etapa de lanzamiento de un software cuando ya se considera en una etapa productiva y con una difusión suficiente para que sea accesible a todo el mundo. Pero, ¿Es estable esta versión? Analicemos algunos puntos:
 
 ### Instalación
 
-Este creo yo es el punto más flojo. **.NET MAUI** no viene por defecto con las versiones comunes de Visual Studio, si no que hay que ir específicamente a **instalar la versión preview**. Suena contradictorio que algo con disponibilidad general no esté en una versión estable si no preview de Visual Studio. Fuera de eso, y considerando que lo que se instala es un Visual Studio paralelo, la instalación es simple, sencilla y no me trajo problemas algunos en Windows y MacOS. Pulgar abajo en este punto igual.
+Este creo yo es el punto más flojo. **.NET MAUI** no viene por defecto con las versiones comunes de Visual Studio, sino que hay que ir específicamente a **instalar la versión preview**. Suena contradictorio que algo con disponibilidad general no esté en una versión estable si no preview de Visual Studio. Fuera de eso, y considerando que lo que se instala es un Visual Studio paralelo, la instalación es simple, sencilla y no me trajo problemas algunos en Windows y MacOS. Pulgar abajo en este punto igual.
 
 ### Plataformas
 
@@ -38,7 +38,7 @@ Esto viene bien, y creo que se debe a que hubo tiempo de sobra desde el anuncio 
 
 ### Issues
 
-Este es otro punto flojo. Si miramos el [repositorio de MAUI](https://github.com/dotnet/maui), aún existen **más de 1300 issues abiertos, de los cuales más de 800 son catalogados como "bugs"**. Si bien es cierto que el producto se puede instalar e utilizar, no me da la confianza suficiente aún como para decir que es estable. Pulgar abajo en este punto también.
+Este es otro punto flojo. Si miramos el [repositorio de MAUI](https://github.com/dotnet/maui), aún existen **más de 1300 issues abiertos, de los cuales más de 800 son catalogados como "bugs"**. Si bien es cierto que el producto se puede instalar y utilizar, no me da la confianza suficiente aún como para decir que es estable. Pulgar abajo en este punto también.
 
 ## Conclusiones
 

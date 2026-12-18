@@ -12,3 +12,9 @@ This was a new edition of a community event for Latin America where I joined wit
 If you're evaluating how to bring AI into your workflow in a practical way, this video shows concrete use cases and a very grounded approach.
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/RILAaxma8c8" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+
+## Keep exploring
+
+Choose a concrete task and describe its context. Review and test every suggestion before integrating it into your project.
+
+Related resource: [GitHub Copilot](https://docs.github.com/copilot).

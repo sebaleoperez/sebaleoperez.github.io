@@ -12,3 +12,9 @@ AI agents are no longer a promise — they’re here, and they’re starting to 
 If you’ve been following the wave of applied AI, this episode will help you organize the map.
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/ymEisVetQRU" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+
+## Keep exploring
+
+Define a concrete task for an agent and consider what tools it needs, how to supervise it, and how to verify its results.
+
+Related resource: [Microsoft Learn · AI](https://learn.microsoft.com/ai/).

@@ -38,3 +38,9 @@ Mejoras de rendimiento, formularios, estado y JS interop en la nueva versión.
 Una demo en vivo de agentes en Telegram, integrando LLMs y decisiones autónomas.
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/-9lhL27fxAE" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+
+## Para seguir explorando
+
+Definí una tarea concreta para un agente y evaluá qué herramientas necesita, cómo supervisarlo y cómo comprobar sus resultados.
+
+Recurso relacionado: [Microsoft Learn · AI](https://learn.microsoft.com/ai/).

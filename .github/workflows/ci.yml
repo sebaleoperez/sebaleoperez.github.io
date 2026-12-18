@@ -19,6 +19,15 @@ jobs:
         with:
           bundler-cache: true
 
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install site tooling
+        run: npm ci
+
       - name: Validate front matter
         run: ruby scripts/validate_front_matter.rb
 
@@ -27,6 +36,29 @@ jobs:
 
       - name: Build site
         run: bundle exec jekyll build
+
+      - name: Optimize images
+        run: node scripts/optimize_images.cjs
+
+      - name: Check existing URLs
+        run: ruby scripts/check_urls.rb
+
+      - name: Check performance budgets
+        run: node scripts/check_budgets.cjs
+
+      - name: Install browser for checks
+        run: npx playwright install --with-deps chromium
+
+      - name: Run browser and accessibility checks
+        run: npm test
+
+      - name: Upload browser screenshots on failure
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: browser-checks
+          path: test-results/
+          if-no-files-found: ignore
 
       - name: Check links
         uses: lycheeverse/lychee-action@v2

@@ -3,7 +3,7 @@ layout: post
 title:  "Novedades de enero 2026: IA, Cloud y .NET"
 date:   2026-01-31 00:00:00 -0300
 tags: [español,ia,cloud,azure,dotnet,github,copilot]
-img: posts/2026/01/012026.png
+img: posts/2026/01/012026.jpg
 lang: es
 ---
 
@@ -31,7 +31,7 @@ Fuente: <https://github.blog/changelog/2026-01-15-agentic-memory-for-github-copi
 ## Copilot CLI: foco del mes
 
 ### Mejoras importantes
-Se agregan plan mode, mejor manejo de contexto, delegacion en background e integracion mas fluida con GitHub CLI.
+Se agregan plan mode, mejor manejo de contexto, delegación en background e integración más fluida con GitHub CLI.
 
 Fuente: <https://github.blog/changelog/2026-01-21-github-copilot-cli-plan-before-you-build-steer-as-you-go/>
 
@@ -52,7 +52,7 @@ SDK oficial para integrar Copilot de forma programatica. Incluye SDK para .NET (
 Fuente: <https://github.blog/changelog/2026-01-14-copilot-sdk-in-technical-preview/>
 
 ### BYOK (Bring Your Own Key)
-Mejoras en configuracion y soporte de proveedores para entornos enterprise.
+Mejoras en configuración y soporte de proveedores para entornos enterprise.
 
 Fuente: <https://github.blog/changelog/2026-01-15-github-copilot-bring-your-own-key-byok-enhancements/>
 

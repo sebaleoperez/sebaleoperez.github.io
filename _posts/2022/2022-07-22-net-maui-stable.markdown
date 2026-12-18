@@ -38,7 +38,7 @@ This looks good, likely because there was plenty of time between the initial ann
 
 ### Issues
 
-Another weak spot. If you look at the [MAUI repository](https://github.com/dotnet/maui), there are still **over 1300 open issues, with more than 800 labeled as “bugs.”**. While the product can be installed and used, it doesn’t yet give me full confidence to say it’s stable. Thumbs down here as well.
+Another weak spot. If you look at the [MAUI repository](https://github.com/dotnet/maui), there are still **over 1300 open issues, with more than 800 labeled as “bugs.”** While the product can be installed and used, it doesn’t yet give me full confidence to say it’s stable. Thumbs down here as well.
 
 ## Conclusions
 

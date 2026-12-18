@@ -31,10 +31,8 @@
       const urlParams = new URLSearchParams(window.location.search);
       let lang = urlParams.get("lang");
 
-      // Si no hay lang en la URL, usar el idioma del navegador sin forzar redirect
-      if (!lang) {
-        const browserLang = navigator.language || navigator.userLanguage;
-        lang = browserLang.startsWith("es") ? "es" : "en";
+      if (!["es", "en"].includes(lang)) {
+        lang = (navigator.language || 'es').toLowerCase().startsWith('es') ? 'es' : 'en';
       }
 
       const pageLabel = document.querySelector('.page-number-label');
@@ -49,12 +47,6 @@
         link.href = url.pathname + url.search;
       });
 
-      // Filtra bloques por idioma
-      document.querySelectorAll('[data-lang]').forEach(block => {
-        const blockLang = block.dataset.lang;
-        block.style.display = (blockLang === lang) ? "" : "none";
-      });
-    
     });
     </script>
 </div>

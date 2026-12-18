@@ -1,5 +1,5 @@
-title: Hello World ! Soy sebaleoperez
-description: "Blog personal sobre desarrollo, .NET, Web3 y más"
+title: Sebastián Pérez | Microsoft MVP y desarrollador
+description: "Artículos, charlas y capacitaciones sobre .NET, Azure, inteligencia artificial y desarrollo de software."
   
 permalink: ':title/'
 baseurl: "" # the subpath of your site, e.g. /blog
@@ -38,4 +38,4 @@ plugins:
 paginate: 20
 paginate_path: "/page/:num"
 
-exclude: ["Gemfile", "Gemfile.lock", "LICENSE", "README.md"]
+exclude: ["Gemfile", "Gemfile.lock", "LICENSE", "README.md", "EDITORIAL.md", "DEVELOPMENT.md", "package.json", "package-lock.json", "playwright.config.cjs", "node_modules", "scripts", "tests", "test-results", "playwright-report"]

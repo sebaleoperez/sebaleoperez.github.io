@@ -11,7 +11,7 @@ Seguimos con esta serie de artículos que detallan algunos conceptos básicos de
 
 ## Defensa en profundidad (Defense in depth)
 
-Estoy seguro que en el último tiempo han visto alguna de esas películas de robos sofisticados a un banco. En general, el botín se encuentra no sólo en una caja de seguridad que es muy difícil de vulnerar, sino que además está protegida por alarmas, guardias de seguridad, un sistema de cámaras, lecturas de retinas, lasers invisibles (muy cinematográfico) y hasta sistema de detección de movimiento. En resumen, no alcanza con vulnerar una capa de seguridad para poder acceder al botín, sino que **hay que vulnerar varias capas de seguridad para poder acceder** al mismo. Esto es lo que se conoce como **defensa en profundidad**.
+Estoy seguro que en el último tiempo han visto alguna de esas películas de robos sofisticados a un banco. En general, el botín se encuentra no sólo en una caja de seguridad que es muy difícil de vulnerar, sino que además está protegida por alarmas, guardias de seguridad, un sistema de cámaras, lecturas de retinas, láseres invisibles (muy cinematográfico) y hasta sistema de detección de movimiento. En resumen, no alcanza con vulnerar una capa de seguridad para poder acceder al botín, sino que **hay que vulnerar varias capas de seguridad para poder acceder** al mismo. Esto es lo que se conoce como **defensa en profundidad**.
 
 Este es un ejemplo de cómo podría plantearse en un sistema:
 

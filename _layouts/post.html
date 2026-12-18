@@ -40,6 +40,24 @@ layout: main
   {% assign listen_start_label = 'Listen article' %}
   {% assign listen_stop_label = 'Stop' %}
 {% endif %}
+{% assign cta_service_es = 'Conocé mis servicios' %}
+{% assign cta_service_en = 'Explore my services' %}
+{% if page.tags contains 'copilot' %}
+  {% assign cta_service_es = 'Consultá por un workshop de Copilot' %}
+  {% assign cta_service_en = 'Ask about a Copilot workshop' %}
+{% elsif page.tags contains 'blockchain' or page.tags contains 'web3' or page.tags contains 'ethereum' %}
+  {% assign cta_service_es = 'Conversemos sobre blockchain y Web3' %}
+  {% assign cta_service_en = 'Discuss blockchain and Web3' %}
+{% elsif page.tags contains 'ia' or page.tags contains 'ai' or page.tags contains 'mcp' %}
+  {% assign cta_service_es = 'Consultá por capacitaciones en IA' %}
+  {% assign cta_service_en = 'Ask about AI training' %}
+{% elsif page.tags contains 'azure' or page.tags contains 'cloud' %}
+  {% assign cta_service_es = 'Conversemos sobre cloud y Azure' %}
+  {% assign cta_service_en = 'Discuss cloud and Azure' %}
+{% elsif page.tags contains 'dotnet' or page.tags contains '.net' %}
+  {% assign cta_service_es = 'Consultá por capacitaciones en .NET' %}
+  {% assign cta_service_en = 'Ask about .NET training' %}
+{% endif %}
 {% assign listen_start_icon = '🔊' %}
 {% assign listen_stop_icon = '⏹️' %}
 {% assign copy_icon = '🔗' %}
@@ -50,7 +68,7 @@ layout: main
   {% if post.url != page.url and post.lang == post_lang %}
     {% assign is_related = false %}
     {% for tag in post.tags %}
-      {% if page.tags contains tag %}
+      {% if tag != 'español' and tag != 'english' and tag != 'englsh' and page.tags contains tag %}
         {% assign is_related = true %}
         {% break %}
       {% endif %}
@@ -79,7 +97,7 @@ layout: main
           {% if page.img_webp %}
           <source type="image/webp" srcset="{{"/assets/img/" | prepend: site.baseurl | append : page.img_webp}}">
           {% endif %}
-          <img loading="lazy" decoding="async" width="1200" height="675" class="page-image" src={{ "/assets/img/" | prepend: site.baseurl | append : page.img}} alt="{{page.title}}" sizes="100vw" itemprop="image">
+          <img loading="lazy" decoding="async" width="1200" height="675" class="page-image" src="{{ "/assets/img/" | prepend: site.baseurl | append : page.img}}" alt="{{page.title}}" sizes="100vw" itemprop="image">
         </picture>
         {% endif %}
         {% if page.fig-caption %}
@@ -135,21 +153,35 @@ layout: main
           {% endfor %}
         </div>
       </div>
+      {% for series in site.data.series %}
+        {% for item in series.posts %}
+          {% if item.es == page.url or item.en == page.url %}
+            <section class="post-cta" aria-label="Series">
+              <p class="post-cta-eyebrow" data-lang="es">Serie de artículos</p><p class="post-cta-eyebrow" data-lang="en">Article series</p>
+              <h2 class="post-cta-title" data-lang="es">{{ series.es | escape }}</h2><h2 class="post-cta-title" data-lang="en">{{ series.en | escape }}</h2>
+              <a class="post-cta-button" href="{{ '/series/' | relative_url }}#{{ series.id }}" data-i18n-text data-label-es="Ver la serie completa" data-label-en="View the full series">Ver la serie completa</a>
+            </section>
+          {% endif %}
+        {% endfor %}
+      {% endfor %}
       {% if has_related_posts %}
       <section class="related-posts" aria-labelledby="related-posts-title">
         <h2 id="related-posts-title" class="related-posts-title">{{ related_title }}</h2>
         <div class="related-posts-grid">
           {% assign related_count = 0 %}
+          {% assign match_levels = '5,4,3,2,1' | split: ',' %}
+          {% for level in match_levels %}
+          {% assign target_score = level | plus: 0 %}
           {% for post in site.posts %}
             {% if post.url != page.url and post.lang == post_lang and related_count < 3 %}
-              {% assign is_related = false %}
+              {% assign match_score = 0 %}
               {% for tag in post.tags %}
-                {% if page.tags contains tag %}
-                  {% assign is_related = true %}
-                  {% break %}
+                {% if tag != 'español' and tag != 'english' and tag != 'englsh' and page.tags contains tag %}
+                  {% assign match_score = match_score | plus: 1 %}
                 {% endif %}
               {% endfor %}
-              {% if is_related %}
+              {% if match_score > 5 %}{% assign match_score = 5 %}{% endif %}
+              {% if match_score == target_score %}
               <article class="related-post-card">
                 <p class="related-post-date">{{ post.date | date: '%Y, %b %d' }}</p>
                 <h3 class="related-post-name"><a href="{{ post.url | prepend: site.baseurl }}">{{ post.title }}</a></h3>
@@ -157,6 +189,7 @@ layout: main
               {% assign related_count = related_count | plus: 1 %}
               {% endif %}
             {% endif %}
+          {% endfor %}
           {% endfor %}
         </div>
       </section>
@@ -167,6 +200,7 @@ layout: main
         <p class="post-cta-copy">{{ cta_body }}</p>
         <div class="post-cta-actions">
           <a class="post-cta-button post-cta-button-primary" href="{{ site.baseurl }}/tags">{{ cta_primary_label }}</a>
+          <a class="post-cta-button" href="{{ site.baseurl }}/services/" data-i18n-text data-label-es="{{ cta_service_es }}" data-label-en="{{ cta_service_en }}">{{ cta_service_es }}</a>
           <a class="post-cta-button" href="https://www.linkedin.com/in/{{ site.social-linkedin }}/" target="_blank" rel="noopener noreferrer">{{ cta_secondary_label }}</a>
         </div>
       </section>

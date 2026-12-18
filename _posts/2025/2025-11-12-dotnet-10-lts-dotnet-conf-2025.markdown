@@ -34,7 +34,7 @@ Focos principales:
 
 Links:
 * Post oficial: <https://devblogs.microsoft.com/dotnet/whats-new-in-csharp-14/>
-* Sesion tecnica: <https://www.youtube.com/watch?v=ZpK7p6mZxZ0>
+* Sesión técnica: <https://www.youtube.com/watch?v=ZpK7p6mZxZ0>
 
 ## ASP.NET Core en .NET 10
 
@@ -48,7 +48,7 @@ Highlights:
 
 Links:
 * Post oficial: <https://devblogs.microsoft.com/dotnet/asp-net-core-dotnet-10/>
-* Sesion dedicada: <https://www.youtube.com/watch?v=Q0R4L8dE7dI>
+* Sesión dedicada: <https://www.youtube.com/watch?v=Q0R4L8dE7dI>
 
 ## IA para devs .NET
 
@@ -68,7 +68,7 @@ Nuevo framework para construir agentes inteligentes con acciones, integraciones 
 
 Links:
 * Anuncio oficial: <https://devblogs.microsoft.com/dotnet/introducing-agent-framework-dotnet/>
-* Sesion: <https://www.youtube.com/watch?v=JpP7ZQZyJqM>
+* Sesión: <https://www.youtube.com/watch?v=JpP7ZQZyJqM>
 
 ## Visual Studio 2026
 
@@ -95,9 +95,9 @@ Novedades:
 
 Links:
 * Post oficial: <https://devblogs.microsoft.com/dotnet/dotnet-maui-dotnet-10/>
-* Sesion: <https://www.youtube.com/watch?v=H6Wq9k7cVq0>
+* Sesión: <https://www.youtube.com/watch?v=H6Wq9k7cVq0>
 
-## Conclusion
+## Conclusión
 
 La .NET Conf 2025 dejó un mensaje claro:
 * .NET 10 es la nueva base LTS para producción

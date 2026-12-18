@@ -41,7 +41,7 @@ Dir.glob(POST_GLOB, File::FNM_EXTGLOB).sort.each do |file_path|
     next
   end
 
-  image = data["img"].to_s.strip
+  image = (data["social_image"] || data["img"]).to_s.strip
   if image.empty?
     issues << "#{relative_path}: missing img for social metadata"
     next

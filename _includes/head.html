@@ -4,13 +4,22 @@
   {%- assign raw_description = page.description | default: page.excerpt | default: site.description -%}
   {%- assign meta_description = raw_description | strip_html | strip_newlines | replace: '  ', ' ' | strip | truncate: 160 -%}
   {%- assign canonical_url = site.url | append: page.url | default: site.url -%}
+  {%- if page.ui_lang == 'es' -%}
+    {%- assign canonical_url = site.url | append: site.baseurl | append: '/' -%}
+    {%- if page.localized_route != '' -%}
+      {%- assign canonical_url = canonical_url | append: page.localized_route | append: '/' -%}
+    {%- endif -%}
+  {%- endif -%}
   {%- assign author_image = site.author-img | remove_first: '/' -%}
   {%- assign meta_image = site.url | append: site.baseurl | append: '/assets/img/' | append: author_image -%}
-  {%- if page.img -%}
-    {%- if page.img contains 'http' -%}
-      {%- assign meta_image = page.img -%}
+  {%- assign social_image = page.social_image | default: page.img -%}
+  {%- if social_image -%}
+    {%- if social_image contains 'http' -%}
+      {%- assign meta_image = social_image -%}
     {%- else -%}
-      {%- assign page_image = page.img | remove_first: '/' -%}
+      {%- assign page_image = social_image -%}
+      {%- assign first_character = page_image | slice: 0, 1 -%}
+      {%- if first_character == '/' -%}{%- assign page_image = page_image | remove_first: '/' -%}{%- endif -%}
       {%- assign meta_image = site.url | append: site.baseurl | append: '/assets/img/' | append: page_image -%}
     {%- endif -%}
   {%- endif -%}
@@ -85,6 +94,11 @@
 	<meta http-equiv="X-UA-Compatible" content="IE=edge">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
   <link rel="canonical" href="{{ canonical_url }}">
+  {% if page.ui_lang or page.localized_original %}
+  <link rel="alternate" hreflang="es" href="{{ site.url }}{{ site.baseurl }}/{% if page.localized_route != '' %}{{ page.localized_route }}/{% endif %}">
+  <link rel="alternate" hreflang="en" href="{{ site.url }}{{ site.baseurl }}/en/{% if page.localized_route != '' %}{{ page.localized_route }}/{% endif %}">
+  <link rel="alternate" hreflang="x-default" href="{{ site.url }}{{ site.baseurl }}/{% if page.localized_route != '' %}{{ page.localized_route }}/{% endif %}">
+  {% endif %}
   {% if alternate_page %}
   {% if current_page_lang == 'es' %}
     {% assign x_default_url = page.url %}
@@ -147,7 +161,7 @@
 	<!-- Google Fonts — Sora (display) + Inter (UI/body) + JetBrains Mono (code/meta) -->
   <link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 	<!-- Styles -->
-	<link rel="stylesheet" href="{{ "/assets/css/modern.css" | prepend: site.baseurl }}">
+	<link rel="stylesheet" href="{{ "/assets/css/modern.css" | prepend: site.baseurl }}?v={{ site.time | date: '%s' }}">
 	<!-- Set theme + js flag before first paint (no FOUC, no invisible content without JS) -->
 	<script>
 		document.documentElement.classList.add("js");

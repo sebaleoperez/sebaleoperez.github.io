@@ -15,7 +15,7 @@ Veamos los anuncios y novedades más importantes:
 
 **Github Copilot: un miembro más de tu equipo de desarrollo**
 
-Cómo??? Sí, lo que leiste. A partir de ahora, cuando tengas algún issue o tarea en tu repositorio, vas a poder asignársela al bueno de Copilot, quien se encargará de abordar la tarea, hacer un PR (pull request) y documentar todo lo que sea necesario. Además, estará atento a los posibles cambios y ajustes que le pidas. Y esto va a generar polémica. Muchos lo verán como el camino a un desarrollo más ágil y eficiente, otro como menos trabajo disponible para el equipo de desarrollo. ¿Qué opinas?
+Cómo??? Sí, lo que leíste. A partir de ahora, cuando tengas algún issue o tarea en tu repositorio, vas a poder asignársela al bueno de Copilot, quien se encargará de abordar la tarea, hacer un PR (pull request) y documentar todo lo que sea necesario. Además, estará atento a los posibles cambios y ajustes que le pidas. Y esto va a generar polémica. Muchos lo verán como el camino a un desarrollo más ágil y eficiente, otro como menos trabajo disponible para el equipo de desarrollo. ¿Qué opinás?
 
 **Copilot Chat para Visual Studio Code será Open Source**
 
@@ -47,7 +47,7 @@ Copilot tiene ahora la capacidad de trabajar en modernizar aplicaciones para mig
 
 **Windows AI Foundry**
 
-Una plataforma similar a la de la nuble (Azure AI Foundry) pero con enfoque local sobre Windows. No sólo podemos aprovechar las ventajas de usar modelos locales si no que también podemos ejecutar procesos de Computer Vision y lenguaje natural sobre Windows.
+Una plataforma similar a la de la nube (Azure AI Foundry) pero con enfoque local sobre Windows. No sólo podemos aprovechar las ventajas de usar modelos locales sino que también podemos ejecutar procesos de Computer Vision y lenguaje natural sobre Windows.
 
 **WSL open source**
 

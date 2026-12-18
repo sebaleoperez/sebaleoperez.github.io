@@ -12,3 +12,9 @@ In this episode we dive straight into the data universe with Javier Villegas. We
 If you work with data or you’re shaping your strategy, this conversation will give you a lot of perspective.
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/IfuQRQHXshA" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+
+## Keep exploring
+
+Identify the question you want to answer with data, which sources are available, and how you would evaluate their quality.
+
+Related resource: [Microsoft Learn · Training](https://learn.microsoft.com/training/).

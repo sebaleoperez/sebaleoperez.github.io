@@ -12,3 +12,9 @@ El MUG celebró sus 30 años con un evento en vivo cargado de charlas técnicas,
 En este post dejo embebido el video arrancando directamente en el momento de mi presentiacón con motivo de la próxima salida de .NET 10, con un poco de nostalgia y mucha información sobre lo que se viene.
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/JoI9kYEyZno?start=6924" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+
+## Para seguir explorando
+
+Identificá una mejora que puedas aplicar en tu proyecto y revisá su compatibilidad con la versión de .NET que utilizás.
+
+Recurso relacionado: [.NET](https://learn.microsoft.com/dotnet/).

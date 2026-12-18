@@ -11,4 +11,4 @@ Have you heard about Blockchain? Do you know what it’s all about? I’m sharin
 
 [Everything You Need to Know About Blockchain](https://www.xablu.com/2020/04/29/blockchain-things-you-need-to-know/)
 
-nterested in learning more? Is there a specific topic you’d like to explore further? Let me know on [twitter](https://www.twitter.com/sebaleoperez).
+IInterested in learning more? Is there a specific topic you’d like to explore further? Let me know on [twitter](https://www.twitter.com/sebaleoperez).

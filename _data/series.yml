@@ -1,0 +1,18 @@
+- id: seguridad-azure
+  es: Fundamentos de seguridad en Azure
+  en: Azure security fundamentals
+  posts:
+    - { es: /seguridad-azure-1/, en: /azure-security-1/ }
+    - { es: /seguridad-azure-2/, en: /azure-security-2/ }
+    - { es: /seguridad-azure-3/, en: /azure-security-3/ }
+    - { es: /seguridad-azure-4/, en: /azure-security-4/ }
+    - { es: /seguridad-azure-5/, en: /azure-security-5/ }
+- id: dotnet-baires-conf-2025
+  es: .NET Baires Conf 2025
+  en: .NET Baires Conf 2025
+  posts:
+    - { es: /dotnet-baires-conf-2025-dia-1/, en: /dotnet-baires-conf-2025-dia-1-en/ }
+    - { es: /dotnet-baires-conf-2025-dia-2/, en: /dotnet-baires-conf-2025-dia-2-en/ }
+    - { es: /dotnet-baires-conf-2025-dia-3/, en: /dotnet-baires-conf-2025-dia-3-en/ }
+    - { es: /dotnet-baires-conf-2025-dia-4/, en: /dotnet-baires-conf-2025-dia-4-en/ }
+    - { es: /dotnet-baires-conf-2025-dia-5/, en: /dotnet-baires-conf-2025-dia-5-en/ }

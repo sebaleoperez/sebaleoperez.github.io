@@ -13,3 +13,9 @@ En este episodio salimos a caminar con Quique Dutra para hablar de un tema funda
 Si querés una conversación clara sobre el estado actual de la ciberseguridad, este capítulo es para vos. Dejame saber en los comentarios si conocés algún caso interesante para compartir.
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/OqGJWwgCzzk" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+
+## Para seguir explorando
+
+Revisá los accesos, la protección de datos y la respuesta ante incidentes de tu entorno. ¿Qué riesgo abordarías primero?
+
+Recurso relacionado: [Microsoft Learn · Seguridad](https://learn.microsoft.com/security/).

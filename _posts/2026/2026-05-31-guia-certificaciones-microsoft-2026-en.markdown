@@ -13,4 +13,10 @@ It is a good starting point if you want to review learning paths, identify which
 
 If you want to enter the giveaway for Pablito's book, do not forget to leave a comment on the video.
 
+## How to use this guide
+
+The conversation is a starting point for choosing a learning path that fits your role and professional goals. Before choosing a certification, identify the role you want to develop, review its requirements, and compare the exam topics with your practical experience.
+
+Certifications and requirements change over time. Check the [official Microsoft Learn credentials catalog](https://learn.microsoft.com/en-us/credentials/) for current options and requirements.
+
 <iframe width="560" height="315" src="https://www.youtube.com/embed/0KYbWgjP12E" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>

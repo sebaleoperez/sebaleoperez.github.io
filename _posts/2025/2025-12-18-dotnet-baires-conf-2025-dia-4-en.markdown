@@ -38,3 +38,9 @@ Performance, forms, state, and JS interop improvements in the new release.
 A live demo of Telegram agents integrating LLMs and autonomous decisions.
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/-9lhL27fxAE" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+
+## Keep exploring
+
+Define a concrete task for an agent and consider what tools it needs, how to supervise it, and how to verify its results.
+
+Related resource: [Microsoft Learn · AI](https://learn.microsoft.com/ai/).

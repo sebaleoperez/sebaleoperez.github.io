@@ -34,4 +34,4 @@ El [repositorio](https://github.com/dotnet/maui/labels/t%2Fbug) tiene 1500 issue
 
 ## Conclusiones
 
-El puntaje mejoró (3/5), pero no tanto. Es un paso. Es evidente el avance y creo que estaremos en condiciones de ver una versión estable para Noviembre con la salida de .NET 7. Mi recomendación no cambia, es hora de migrar a .NET MAUI a pesar de los issues. Estando a un par de meses, no comenzaría un proyecto con Xamarin Forms. Ya hemos estado ahí y hemos sobrevivido, lo haremos una vez más. De todos modos, volveremos a hablar en Noviembre de este tema, disminuirán los issues ? Cuentenme su experiencia.
+El puntaje mejoró (3/5), pero no tanto. Es un paso. Es evidente el avance y creo que estaremos en condiciones de ver una versión estable para Noviembre con la salida de .NET 7. Mi recomendación no cambia, es hora de migrar a .NET MAUI a pesar de los issues. Estando a un par de meses, no comenzaría un proyecto con Xamarin Forms. Ya hemos estado ahí y hemos sobrevivido, lo haremos una vez más. De todos modos, volveremos a hablar en Noviembre de este tema, disminuirán los issues ? Cuéntenme su experiencia.

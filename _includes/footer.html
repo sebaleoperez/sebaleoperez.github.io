@@ -1,0 +1,33 @@
+<!-- Footer -->
+<footer class="site-footer">
+      <div class="footer-inner">
+            <div class="footer-about">
+                  <p class="footer-bio" data-lang="es">Desarrollador web, mobile y blockchain. También juego al básquet.</p><p class="footer-bio" data-lang="en">Web, mobile and blockchain developer. I also play basketball.</p><a href="{{ site.baseurl }}/about/" data-i18n-text data-label-es="Sobre mí" data-label-en="About me">Sobre mí</a>
+            </div>
+            <div class="footer-platforms">
+                  <p class="footer-section-title" data-i18n-text data-label-es="Plataformas" data-label-en="Platforms">Plataformas</p>
+                  <ul class="footer-platform-list">
+                        <li><a href="https://www.youtube.com/channel/UCjm14K2SX978Z62XUbXTlwA/playlists" target="_blank" rel="noopener"><svg class="icon icon-youtube" aria-hidden="true"><use href="#icon-youtube"></use></svg> YouTube</a></li>
+                        <li><a href="https://www.meetup.com/es/net-baires/" target="_blank" rel="noopener"><svg class="icon icon-users" aria-hidden="true"><use href="#icon-users"></use></svg> Net-Baires</a></li>
+                        <li><a href="https://mvp.microsoft.com/en-us/PublicProfile/5003354" target="_blank" rel="noopener"><svg class="icon icon-windows" aria-hidden="true"><use href="#icon-windows"></use></svg> Microsoft MVP</a></li>
+                        <li><a href="https://sessionize.com/sebaleoperez" target="_blank" rel="noopener"><svg class="icon icon-mic" aria-hidden="true"><use href="#icon-mic"></use></svg> Sessionize</a></li>
+                        <li><a href="https://platzi.com/profesores/sebaleoperez/" target="_blank" rel="noopener"><svg class="icon icon-graduation" aria-hidden="true"><use href="#icon-graduation"></use></svg> Platzi</a></li>
+                        <li><a href="https://www.credly.com/users/sebastian-perez.f02ebce5/badges" target="_blank" rel="noopener"><svg class="icon icon-award" aria-hidden="true"><use href="#icon-award"></use></svg> Credly</a></li>
+                  </ul>
+            </div>
+            <div class="footer-contact">
+                  <p class="footer-section-title" data-i18n-text data-label-es="Contacto" data-label-en="Contact">Contacto</p>
+                  <ul class="footer-contact-list">
+                        <!-- No plaintext mailto: here on purpose — scrapers harvest exposed
+                             addresses for spam. The contact form (#contact) still delivers to
+                             this inbox under the hood; LinkedIn is the other public channel. -->
+                        {% if site.social-github %}
+                        <li><a href="https://github.com/{{site.social-github}}" target="_blank" rel="noopener"><svg class="icon icon-github" aria-hidden="true"><use href="#icon-github"></use></svg> github.com/{{site.social-github}}</a></li>
+                        {% endif %}
+                  </ul>
+            </div>
+      </div>
+      <div class="footer-bottom">
+            <p>{{site.time | date: '%Y'}} &copy; {{site.author}} · <span data-i18n-text data-label-es="Creado con" data-label-en="Built with">Creado con</span> <a href="https://jekyllrb.com" target="_blank" rel="noopener">Jekyll</a></p>
+      </div>
+</footer>

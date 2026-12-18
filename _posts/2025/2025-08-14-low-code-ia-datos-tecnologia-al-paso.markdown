@@ -12,3 +12,9 @@ Volvemos con un episodio bien movido: caminamos y charlamos con los Power Mates 
 Si te interesan las tendencias y cómo aterrizarlas en proyectos reales, este episodio está lleno de buenas pistas.
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/F0v1YVoojb8" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+
+## Para seguir explorando
+
+Evaluá qué parte de un proceso se puede automatizar y qué datos y permisos requiere.
+
+Recurso relacionado: [Microsoft Power Platform](https://learn.microsoft.com/power-platform/).

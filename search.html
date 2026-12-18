@@ -11,7 +11,7 @@ permalink: /search/
     <p id="searchLead" class="search-lead">Jump into the archive by keyword, topic, or year.</p>
     <div class="search-input-wrapper">
       <svg class="search-icon icon" aria-hidden="true"><use href="#icon-search"></use></svg>
-      <input type="text" id="searchInput" class="search-input" placeholder="Type to search posts..." autofocus autocomplete="off">
+      <input type="search" id="searchInput" aria-label="Buscar artículos / Search articles" class="search-input" placeholder="Type to search posts..." autofocus autocomplete="off">
       <button id="searchClear" class="search-clear" aria-label="Clear search" style="display:none;">✕</button>
     </div>
   </div>
@@ -38,7 +38,7 @@ permalink: /search/
   <p id="searchEmpty" class="search-empty" style="display:none;">No results found.</p>
 </div>
 
-<script src="https://unpkg.com/lunr@2.3.9/lunr.min.js"></script>
+
 <script>
 (function() {
   const copy = {
@@ -88,7 +88,8 @@ permalink: /search/
 
   const ignoredTags = new Set(['español', 'english']);
 
-  let index;
+  const normalize = value => (value || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+  const escapeHtml = value => String(value || '').replace(/[&<>"']/g, char => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
   let posts = [];
   let currentLang = 'en';
   let activeTag = 'all';
@@ -111,13 +112,7 @@ permalink: /search/
   async function loadIndex() {
     const resp = await fetch('{{ site.baseurl }}/search.json');
     posts = normalizePosts(await resp.json());
-    index = lunr(function() {
-      this.ref('url');
-      this.field('title', { boost: 10 });
-      this.field('tags', { boost: 5 });
-      this.field('content');
-      posts.forEach(p => this.add(p));
-    });
+
   }
 
   function matchesFilters(post) {
@@ -136,23 +131,12 @@ permalink: /search/
       return filteredPosts.sort((left, right) => right.date.localeCompare(left.date));
     }
 
-    try {
-      const results = index.search(`${query}~1`);
-      return results
-        .map(result => posts.find(post => post.url === result.ref))
-        .filter(Boolean)
-        .filter(matchesFilters);
-    } catch (error) {
-      try {
-        const results = index.search(`${query}*`);
-        return results
-          .map(result => posts.find(post => post.url === result.ref))
-          .filter(Boolean)
-          .filter(matchesFilters);
-      } catch (fallbackError) {
-        return [];
-      }
-    }
+    const terms = normalize(query).split(/\s+/).filter(Boolean);
+    return filteredPosts.map(post => {
+      const title = normalize(post.title), tags = normalize(post.tags.join(' ')), content = normalize(post.content);
+      const score = terms.reduce((total, term) => total + (title.includes(term) ? 10 : 0) + (tags.includes(term) ? 5 : 0) + (content.includes(term) ? 1 : 0), 0);
+      return { post, score, matches: terms.every(term => title.includes(term) || tags.includes(term) || content.includes(term)) };
+    }).filter(result => result.matches).sort((a, b) => b.score - a.score || b.post.date.localeCompare(a.post.date)).map(result => result.post);
   }
 
   function renderChips(containerId, items, activeValue, allLabel, clickHandler) {
@@ -218,13 +202,13 @@ permalink: /search/
       <div class="search-suggestion-card">
         <p class="search-suggestion-label">${ui.browseLatest}</p>
         <ul class="search-suggestion-list">
-          ${latest.map(post => `<li><a href="${post.url}">${post.title}</a></li>`).join('')}
+          ${latest.map(post => `<li><a href="${post.url}">${escapeHtml(post.title)}</a></li>`).join('')}
         </ul>
       </div>
       <div class="search-suggestion-card">
         <p class="search-suggestion-label">${ui.tryTopic}</p>
         <div class="search-suggestion-tags">
-          ${topTags.map(tag => `<button type="button" class="search-chip" data-suggested-tag="${tag}">#${tag}</button>`).join('')}
+          ${topTags.map(tag => `<button type="button" class="search-chip" data-suggested-tag="${escapeHtml(tag)}">#${escapeHtml(tag)}</button>`).join('')}
         </div>
         <p class="search-suggestion-hint">${ui.tryYear}</p>
       </div>
@@ -252,17 +236,17 @@ permalink: /search/
     empty.style.display = 'none';
     suggestions.style.display = 'none';
     container.innerHTML = results.map(post => {
-      const tags = post.tags.map(t => `<span class="search-tag">#${t}</span>`).join(' ');
+      const tags = post.tags.map(t => `<span class="search-tag">#${escapeHtml(t)}</span>`).join(' ');
       return `
         <a href="${post.url}" class="search-result-item">
-          <div class="search-result-title">${post.title}</div>
+          <div class="search-result-title">${escapeHtml(post.title)}</div>
           <div class="search-result-meta">
             <span>${post.date}</span>
             <span>·</span>
             <span>${post.year}</span>
             ${tags}
           </div>
-          <div class="search-result-excerpt">${post.content.substring(0, 150)}...</div>
+          <div class="search-result-excerpt">${escapeHtml(post.content.substring(0, 150))}...</div>
         </a>
       `;
     }).join('');
@@ -293,6 +277,11 @@ permalink: /search/
     const input = document.getElementById('searchInput');
     const clearBtn = document.getElementById('searchClear');
     const query = input.value.trim();
+    const url = new URL(window.location.href);
+    if (query) url.searchParams.set('q', query); else url.searchParams.delete('q');
+    if (activeTag !== 'all') url.searchParams.set('tag', activeTag); else url.searchParams.delete('tag');
+    if (activeYear !== 'all') url.searchParams.set('year', activeYear); else url.searchParams.delete('year');
+    history.replaceState(null, '', url);
     const results = getVisiblePosts(query);
 
     clearBtn.style.display = query ? 'block' : 'none';
@@ -314,10 +303,13 @@ permalink: /search/
 
   document.addEventListener('DOMContentLoaded', async () => {
     const urlParams = new URLSearchParams(window.location.search);
-    currentLang = urlParams.get('lang') || 'en';
+    currentLang = ['es', 'en'].includes(urlParams.get('lang')) ? urlParams.get('lang') : (document.body.dataset.uiLang || ((navigator.language || 'es').toLowerCase().startsWith('es') ? 'es' : 'en')); 
 
     applyCopy();
     await loadIndex();
+    activeTag = urlParams.get('tag') || 'all';
+    activeYear = urlParams.get('year') || 'all';
+    document.getElementById('searchInput').value = urlParams.get('q') || '';
     renderFilters();
     renderSuggestions();
 

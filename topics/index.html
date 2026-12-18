@@ -1,0 +1,12 @@
+---
+layout: main
+title: Temas
+permalink: /topics/
+---
+<section class="home-section">
+  <p class="home-section-eyebrow">Blog</p>
+  <h1 class="home-section-title" data-i18n-text data-label-es="Explorá por tema" data-label-en="Explore by topic">Explorá por tema</h1>
+  <div class="credentials-grid">
+  {% for topic in site.data.topics %}<a href="{{ '/topics/' | append: topic.id | append: '/' | relative_url }}"><strong>{{ topic.title | escape }}</strong><span data-lang="es">{{ topic.es | escape }}</span><span data-lang="en">{{ topic.en | escape }}</span></a>{% endfor %}
+  </div>
+</section>

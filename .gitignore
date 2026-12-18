@@ -7,3 +7,5 @@ vendor
 Gemfile.lock
 Gemfile.lock
 node_modules
+playwright-report/
+test-results/

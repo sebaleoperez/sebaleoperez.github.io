@@ -11,7 +11,7 @@ Tercera entrega de conceptos básicos de seguridad, y en esa ocasión vamos a ha
 
 ## Confianza cero (Zero Trust)
 
-Volviendo a la referencia al mundo del cine, vamos a situarnos esta vez en esas películas de espionaje, donde al final de la trama se devela que ese personaje amable y confiable que había estado ayudando y colaborando en realidad era un traidor. Esto puede pasar en la vida real también. Por eso, cuando se define un modelo de seguridad se debe suponer que nadie es confiable y que todos podemos ser un potencial atacante, y no sólo eso, si no que se asume también que los recursos no son confiables como por ejemplo la red en la que trabajamos. La premisa es **no confíes en nadie, verifica todo**.
+Volviendo a la referencia al mundo del cine, vamos a situarnos esta vez en esas películas de espionaje, donde al final de la trama se devela que ese personaje amable y confiable que había estado ayudando y colaborando en realidad era un traidor. Esto puede pasar en la vida real también. Por eso, cuando se define un modelo de seguridad se debe suponer que nadie es confiable y que todos podemos ser un potencial atacante, y no sólo eso, sino que se asume también que los recursos no son confiables como por ejemplo la red en la que trabajamos. La premisa es **no confíes en nadie, verifica todo**.
 
 Entonces, debemos actuar en consecuencia por ejemplo siendo restrictivos en el acceso a los recursos, otorgando permisos sólo cuando es necesario y dejando registros de los mismos. 
 

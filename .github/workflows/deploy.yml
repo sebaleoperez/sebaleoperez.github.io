@@ -31,6 +31,15 @@ jobs:
         with:
           bundler-cache: true
 
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install site tooling
+        run: npm ci
+
       - name: Validate front matter
         run: ruby scripts/validate_front_matter.rb
 
@@ -41,6 +50,15 @@ jobs:
         env:
           JEKYLL_ENV: production
         run: bundle exec jekyll build
+
+      - name: Optimize images
+        run: node scripts/optimize_images.cjs
+
+      - name: Check existing URLs
+        run: ruby scripts/check_urls.rb
+
+      - name: Check performance budgets
+        run: node scripts/check_budgets.cjs
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3

@@ -14,3 +14,9 @@ Day 3 was all about MAUI: updates, mobile focus, and what’s next for cross‑p
 A direct look at improvements and changes, focused on productivity and real‑world scenarios.
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/KfXI8A71HfQ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+
+## Keep exploring
+
+Consider which platforms your application must support and which shared or platform-specific capabilities it needs.
+
+Related resource: [.NET MAUI](https://learn.microsoft.com/dotnet/maui/).

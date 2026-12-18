@@ -20,3 +20,9 @@ Bruno Capuano’s keynote with the main release highlights and event context.
 An interesting combo for cross‑platform apps with support for distributed scenarios. The talk is in English and goes straight into code.
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/yPVvSWDZOqo" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+
+## Keep exploring
+
+Identify an improvement you can apply to your project and check its compatibility with your .NET version.
+
+Related resource: [.NET](https://learn.microsoft.com/dotnet/).

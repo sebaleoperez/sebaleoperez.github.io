@@ -7,9 +7,9 @@ img: /posts/2020/07/e02a.png
 lang: es
 ---
 
-En esta oportunidad charlamos con [Diego Bonilla](https://uy.linkedin.com/in/diebonilla), socio fundador de Nareia y organizador de la comunidad de Xamarin en Uruguay, contando sobre la evolución de esta plataforma desde su creación y la llega de .NET MAUI.
+En esta oportunidad charlamos con [Diego Bonilla](https://uy.linkedin.com/in/diebonilla), socio fundador de Nareia y organizador de la comunidad de Xamarin en Uruguay, contando sobre la evolución de esta plataforma desde su creación y la llegada de .NET MAUI.
 
-Hablando de MAUI, qué tiene que ver la playa ? Diego te lo cuenta contando su original y loca experiencia.
+Hablando de MAUI, ¿qué tiene que ver la playa? Diego te lo cuenta contando su original y loca experiencia.
 
 Les dejo los links:
 

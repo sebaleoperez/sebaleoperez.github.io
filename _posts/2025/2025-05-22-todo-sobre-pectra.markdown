@@ -13,7 +13,7 @@ Una de las diferencias principales entre Bitcoin y Ethereum es la cantidad de ca
 
 **EIP-7702: EOAs con esteroides**
 
-Con este cambio ahora las EOAs (o sea las cuentas en Ethereum que no son contratos) ahora pueden ejecutar código (bytecode) durante una y sólo una transacción. En cierta forma, es como si la EOA se transformara en una smart wallet por una transacción, pudiendo por ejemplo desdencadenar operaciones luego de transferir, o ejecutar un batch de transacciones, inclusive sponsorear operaciones. También trae algunas consideraciones para versiones antiguas de contratos que asumían que una EOA no podía ejecutar código.
+Con este cambio ahora las EOAs (o sea las cuentas en Ethereum que no son contratos) ahora pueden ejecutar código (bytecode) durante una y sólo una transacción. En cierta forma, es como si la EOA se transformara en una smart wallet por una transacción, pudiendo por ejemplo desencadenar operaciones luego de transferir, o ejecutar un batch de transacciones, inclusive sponsorear operaciones. También trae algunas consideraciones para versiones antiguas de contratos que asumían que una EOA no podía ejecutar código.
 
 **EIP-7691: Blobs x 2**
 
@@ -39,7 +39,7 @@ Se aumentó el historial de hashes almacenados de 256 a 8192 bloques, facilitand
 
 **EIP-7251: mayor límite para el stake**
 
-Se aumentó el saldo que se puede depostar en el proceso de validación de la red de 32 Ethers a 2048. Esto tiene bastantes beneficios, por ejemplo, que si quiero poner en juego 64 Ethers para valir la red ya no necesito contar con dos nodos validadores si no con uno, haciendo más eficiente la red al contar con menos nodos del mismo dueño. También permite hacer staking en valores que no sean múltiplos de 32 como por ejemplo 40 Ethers.
+Se aumentó el saldo que se puede depositar en el proceso de validación de la red de 32 Ethers a 2048. Esto tiene bastantes beneficios, por ejemplo, que si quiero poner en juego 64 Ethers para validar la red ya no necesito contar con dos nodos validadores sino con uno, haciendo más eficiente la red al contar con menos nodos del mismo dueño. También permite hacer staking en valores que no sean múltiplos de 32 como por ejemplo 40 Ethers.
 
 **EIP-7002: Retiros de staking desde transacciones**
 

@@ -14,3 +14,9 @@ Arrancó la .NET Baires Conf 2025 con foco en web. El Día 1 se dedicó a Blazor
 Un recorrido por lo más relevante de .NET 10 para desarrollo web: qué cambia, qué mejora y cómo impacta en proyectos existentes.
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/KBFmVAEeaIc" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+
+## Para seguir explorando
+
+Revisá qué parte de tu aplicación se ejecuta en el servidor y cuál en el navegador. ¿Qué cambiarías al actualizarla?
+
+Recurso relacionado: [ASP.NET Core](https://learn.microsoft.com/aspnet/core/).

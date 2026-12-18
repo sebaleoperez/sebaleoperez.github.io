@@ -1,0 +1,17 @@
+---
+layout: main
+title: Series
+permalink: /series/
+---
+<section class="home-section">
+  <p class="home-section-eyebrow">Blog</p>
+  <h1 class="home-section-title" data-i18n-text data-label-es="Series de artículos" data-label-en="Article series">Series de artículos</h1>
+  {% for series in site.data.series %}
+  <section id="{{ series.id }}" class="archive-item">
+    <h2 data-lang="es">{{ series.es | escape }}</h2><h2 data-lang="en">{{ series.en | escape }}</h2>
+    {% assign languages = 'es,en' | split: ',' %}{% for lang in languages %}<ol data-lang="{{ lang }}">
+      {% for item in series.posts %}{% assign target = item[lang] %}{% for post in site.posts %}{% if post.url == target %}<li><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></li>{% break %}{% endif %}{% endfor %}{% endfor %}
+    </ol>{% endfor %}
+  </section>
+  {% endfor %}
+</section>

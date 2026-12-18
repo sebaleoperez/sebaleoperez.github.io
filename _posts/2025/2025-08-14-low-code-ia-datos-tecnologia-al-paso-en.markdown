@@ -12,3 +12,9 @@ We’re back with a lively episode: we walk and talk with the Power Mates about 
 If you’re interested in trends and how to land them in real projects, this episode is full of good hints.
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/F0v1YVoojb8" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+
+## Keep exploring
+
+Consider which part of a process can be automated and what data and permissions it requires.
+
+Related resource: [Microsoft Power Platform](https://learn.microsoft.com/power-platform/).

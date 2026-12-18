@@ -14,3 +14,9 @@ El Día 3 fue 100% MAUI: novedades, enfoque móvil y lo que viene para quienes c
 Un repaso directo de mejoras y cambios, con foco en productividad y escenarios reales de desarrollo.
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/KfXI8A71HfQ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+
+## Para seguir explorando
+
+Pensá qué plataformas debe soportar tu aplicación y qué capacidades compartidas o específicas necesitás.
+
+Recurso relacionado: [.NET MAUI](https://learn.microsoft.com/dotnet/maui/).

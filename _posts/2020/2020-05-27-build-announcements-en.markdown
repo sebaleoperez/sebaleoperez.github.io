@@ -17,7 +17,7 @@ where we talk about the history of the event and some interesting facts.
 
 **Blazor WebAssembly:** .NET is now available across the entire web development stack (frontend and backend).
 
-**Github Codespaces:** We’ll be able to use the IDE directly from GitHub repositories.
+**GitHub Codespaces:** We’ll be able to use the IDE directly from GitHub repositories.
 
 **Supercomputers:** Microsoft is making strong moves in the supercomputing space with Azure, supported by a partnership with OpenAI.
 

@@ -19,17 +19,17 @@ Durante la pandemia del Covid se produjo un cierre total de actividades deportiv
 
 ![Video análisis para referees](/assets/img/posts/2023/02/checks.jpeg)
 
-No solamente la tecnología ayuda a los árbitros a revisar jugadas con cada vez con más precisión si no que además poseen una App llamada REPS (Referee Engagement and Performance System) de la cual pueden aprender y estudiar para mejorar su performance. A futuro la NBA ya está hablando de incorporar cobros automáticos como el ojo de Halcón del tenis.
+No solamente la tecnología ayuda a los árbitros a revisar jugadas con cada vez con más precisión sino que además poseen una App llamada REPS (Referee Engagement and Performance System) de la cual pueden aprender y estudiar para mejorar su performance. A futuro la NBA ya está hablando de incorporar cobros automáticos como el ojo de Halcón del tenis.
 
 ## Apps para empleados
 
-1800 empleados de la NBA cuentan con una aplicación mobile-first de uso interno para que con puedan autenticarse de forma fácil a través de un single sign-on y tengan toda la información consolidad en un sólo punto de acceso. Esto ayuda no sólo a lo que tiene que ver con venta de entradas si no también al trabajo diario que se debe realizar en una franquicia.
+1800 empleados de la NBA cuentan con una aplicación mobile-first de uso interno para que puedan autenticarse de forma fácil a través de un single sign-on y tengan toda la información consolidada en un sólo punto de acceso. Esto ayuda no sólo a lo que tiene que ver con venta de entradas sino también al trabajo diario que se debe realizar en una franquicia.
 
 ## Nueva aplicación de la NBA
 
 ![Nueva app de la NBA](/assets/img/posts/2023/02/app-nba.png)
 
-La aplicación que ofrece la NBA para mostrar estadísticas, noticias y hasta para ver la transmisión en vivo de los partidos ha sufrido una renovación total. El foco estaba puesto en tener una mejor respuesta del mercado y para esto no sólo se aplicaron servicios como Azure App Service, Azure Spring Apps, Azure SQL Database Hyperscale y Azure Cosmos DB si no que también aplicó los conceptos de modernización de Apps que pueden ver en [este link](https://azure.microsoft.com/en-us/solutions/application-and-database-modernization/#overview). 
+La aplicación que ofrece la NBA para mostrar estadísticas, noticias y hasta para ver la transmisión en vivo de los partidos ha sufrido una renovación total. El foco estaba puesto en tener una mejor respuesta del mercado y para esto no sólo se aplicaron servicios como Azure App Service, Azure Spring Apps, Azure SQL Database Hyperscale y Azure Cosmos DB sino que también aplicó los conceptos de modernización de Apps que pueden ver en [este link](https://azure.microsoft.com/en-us/solutions/application-and-database-modernization/#overview). 
 
 ## Lo que se viene
 

@@ -12,3 +12,9 @@ Desde .NET Baires arrancamos el año con meetup virtual para repasar las novedad
 Te lo recomiendo para ordenar prioridades si venís siguiendo el ritmo de lanzamientos y querés quedarte con lo que realmente importa.
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/EDj3X6eiZNk" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+
+## Para seguir explorando
+
+Definí el problema que querés resolver y evaluá qué datos, herramientas y criterios de calidad necesitás.
+
+Recurso relacionado: [Microsoft Learn · AI](https://learn.microsoft.com/ai/).

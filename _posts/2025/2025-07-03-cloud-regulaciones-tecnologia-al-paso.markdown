@@ -12,3 +12,9 @@ lang: es
 Si trabajás con cloud o estás evaluando una migración, esta charla te da contexto y señales claras sobre lo que viene.
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/silKol6JUS0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+
+## Para seguir explorando
+
+Identificá qué datos maneja tu proyecto, en qué región se alojan y qué requisitos de seguridad o cumplimiento aplican.
+
+Recurso relacionado: [Microsoft Learn · Azure](https://learn.microsoft.com/azure/).

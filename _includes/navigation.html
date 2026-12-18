@@ -1,0 +1,78 @@
+<!-- Top Navigation Bar -->
+<nav class="navbar" aria-label="Main navigation">
+      <div class="navbar-inner">
+            <a href="{{site.baseurl}}/" class="navbar-brand">
+                  <img src="{{site.baseurl}}/assets/img/{% if site.author-img %}{{site.author-img}}{% endif %}"
+                        alt="{{site.author}}" class="navbar-avatar">
+                  <span class="navbar-name">{{site.author}}</span>
+            </a>
+
+            <div class="navbar-links">
+                  <ul class="navbar-quicklinks">
+                        <li><a href="{{site.baseurl}}/services/" class="navbar-quicklink" data-i18n-nav data-label-es="Servicios" data-label-en="Services">Servicios</a></li>
+                        <li><a href="{{site.baseurl}}/blog/" class="navbar-quicklink" data-i18n-nav data-label-es="Blog" data-label-en="Blog">Blog</a></li>
+                        <li><a href="{{site.baseurl}}/projects/" class="navbar-quicklink" data-i18n-nav data-label-es="Proyectos" data-label-en="Projects">Proyectos</a></li>
+                        <li><a href="{{site.baseurl}}/talks/" class="navbar-quicklink" data-i18n-nav data-label-es="Charlas" data-label-en="Talks">Charlas</a></li>
+                        <li><a href="{{site.baseurl}}/about/" class="navbar-quicklink" data-i18n-nav data-label-es="Sobre mí" data-label-en="About">Sobre mí</a></li>
+                        <li><a href="{{site.baseurl}}/#videos" class="navbar-quicklink" data-i18n-nav data-label-es="Videos" data-label-en="Videos">Videos</a></li>
+                        <li><a href="{{site.baseurl}}/#contact" class="navbar-quicklink" data-i18n-nav data-label-es="Contacto" data-label-en="Contact">Contacto</a></li>
+                  </ul>
+                  <ul class="navbar-social">
+                        {% if site.social-github %}
+                        <li><a aria-label="Github" href="https://github.com/{{site.social-github}}" target="_blank" rel="noopener"><svg class="icon icon-github" aria-hidden="true"><use href="#icon-github"></use></svg></a></li>
+                        {% endif %}
+                        {% if site.social-linkedin %}
+                        <li><a aria-label="LinkedIn" href="https://linkedin.com/in/{{site.social-linkedin}}" target="_blank" rel="noopener"><svg class="icon icon-linkedin" aria-hidden="true"><use href="#icon-linkedin"></use></svg></a></li>
+                        {% endif %}
+                        {% if site.social-x %}
+                        <li><a aria-label="X (Twitter)" href="https://x.com/{{ site.social-x }}" target="_blank" rel="noopener"><svg class="icon icon-x" aria-hidden="true"><use href="#icon-x"></use></svg></a></li>
+                        {% endif %}
+                        {% if site.social-instagram %}
+                        <li><a aria-label="Instagram" href="https://instagram.com/{{ site.social-instagram }}" target="_blank" rel="noopener"><svg class="icon icon-instagram" aria-hidden="true"><use href="#icon-instagram"></use></svg></a></li>
+                        {% endif %}
+                  </ul>
+                  <div class="navbar-actions">
+                        <a href="{{site.baseurl}}/search/" class="nav-toggle-btn" aria-label="Search"><svg class="icon icon-search" aria-hidden="true"><use href="#icon-search"></use></svg></a>
+                        <a href="#" id="lang-switcher" class="nav-toggle-btn" aria-label="Switch language">🌐</a>
+                        <button type="button" id="themeToggle" class="nav-toggle-btn" aria-label="Toggle dark mode" aria-pressed="false">🌙</button>
+                  </div>
+            </div>
+
+            <button class="navbar-hamburger" id="navbarHamburger" aria-label="Toggle menu" aria-expanded="false" aria-controls="navbarMobile">
+                  <span></span><span></span><span></span>
+            </button>
+      </div>
+
+      <!-- Mobile menu -->
+      <div class="navbar-mobile" id="navbarMobile">
+            <ul class="navbar-mobile-links">
+                  <li><a href="{{site.baseurl}}/services/" data-i18n-nav data-label-es="Servicios" data-label-en="Services">Servicios</a></li>
+                  <li><a href="{{site.baseurl}}/blog/" data-i18n-nav data-label-es="Blog" data-label-en="Blog">Blog</a></li>
+                  <li><a href="{{site.baseurl}}/projects/" data-i18n-nav data-label-es="Proyectos" data-label-en="Projects">Proyectos</a></li>
+                  <li><a href="{{site.baseurl}}/#videos" data-i18n-nav data-label-es="Videos" data-label-en="Videos">Videos</a></li>
+                  <li><a href="{{site.baseurl}}/talks/" data-i18n-nav data-label-es="Charlas" data-label-en="Talks">Charlas</a></li>
+                  <li><a href="{{site.baseurl}}/about/" data-i18n-nav data-label-es="Sobre mí" data-label-en="About">Sobre mí</a></li>
+                  <li><a href="{{site.baseurl}}/#contact" data-i18n-nav data-label-es="Contacto" data-label-en="Contact">Contacto</a></li>
+            </ul>
+            <ul class="navbar-social">
+                  {% if site.social-github %}
+                  <li><a aria-label="Github" href="https://github.com/{{site.social-github}}" target="_blank" rel="noopener"><svg class="icon icon-github" aria-hidden="true"><use href="#icon-github"></use></svg> GitHub</a></li>
+                  {% endif %}
+                  {% if site.social-linkedin %}
+                  <li><a aria-label="LinkedIn" href="https://linkedin.com/in/{{site.social-linkedin}}" target="_blank" rel="noopener"><svg class="icon icon-linkedin" aria-hidden="true"><use href="#icon-linkedin"></use></svg> LinkedIn</a></li>
+                  {% endif %}
+                  {% if site.social-x %}
+                  <li><a aria-label="X" href="https://x.com/{{ site.social-x }}" target="_blank" rel="noopener"><svg class="icon icon-x" aria-hidden="true"><use href="#icon-x"></use></svg> X</a></li>
+                  {% endif %}
+                  {% if site.social-instagram %}
+                  <li><a aria-label="Instagram" href="https://instagram.com/{{ site.social-instagram }}" target="_blank" rel="noopener"><svg class="icon icon-instagram" aria-hidden="true"><use href="#icon-instagram"></use></svg> Instagram</a></li>
+                  {% endif %}
+            </ul>
+            <div class="navbar-actions">
+                  <a href="{{site.baseurl}}/search/" class="nav-toggle-btn" aria-label="Search"><svg class="icon icon-search" aria-hidden="true"><use href="#icon-search"></use></svg> Search</a>
+                  <a href="#" id="lang-switcher-mobile" class="nav-toggle-btn" aria-label="Switch language">🌐 Language</a>
+                  <button type="button" id="themeToggle-mobile" class="nav-toggle-btn" aria-label="Toggle dark mode" aria-pressed="false">🌙 Theme</button>
+            </div>
+      </div>
+</nav>
+

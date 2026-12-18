@@ -11,7 +11,7 @@ La inteligencia artificial es sin dudas la innovación tecnológica del año, y 
 
 ## IA Generativa
 
-La IA generativa es un área de la inteligencia artificial que tiene como objetivo crear un contenido nuevo, ya sea una imagen como un texto. Lo curioso (y discutido) es que apela a su "creatividad" para generar este contenido, y esto lo logra en base a su entrenamiento. ¿Por qué discutido? Porque tiene ciertas influencias en base a las fuentes de las cuales aprendió, de la misma forma que lo hacemos los humanos. Lo que sí es cierto es que no es una copia de algo existente si no un contenido completamente nuevo y por lo tanto muchos de estos contenidos generados otorgan derechos de uso comerciales.
+La IA generativa es un área de la inteligencia artificial que tiene como objetivo crear un contenido nuevo, ya sea una imagen como un texto. Lo curioso (y discutido) es que apela a su "creatividad" para generar este contenido, y esto lo logra en base a su entrenamiento. ¿Por qué discutido? Porque tiene ciertas influencias en base a las fuentes de las cuales aprendió, de la misma forma que lo hacemos los humanos. Lo que sí es cierto es que no es una copia de algo existente sino un contenido completamente nuevo y por lo tanto muchos de estos contenidos generados otorgan derechos de uso comerciales.
 
 ## ¿Por qué usarla?
 
@@ -23,7 +23,7 @@ Existen miles de escenarios, pero creo que estos son los mejores para dar los pr
 
 * Creación de contenido y diseños: en segundos y con un simple texto podemos generar imágenes, textos y hasta un diseño para un flyer o una presentación.
 * Asistentes virtuales: si tenemos una fuente de datos o de conocimiento, podemos intergrar muy fácilmente un asistente que maneje lenguaje natural (es decir, que responda como lo haría una persona) y que sea capaz de encontrar información en base a lo que le preguntamos muy rápidamente.
-* Traducciones: no solamente se pueden traducir textos, si no también se puede traducir audio y hasta video con audio integrado. Es realmente sorprendente y tal vez en unos años no necesitaremos más que un traductor con IA integrada para comunicarnos con cualquier persona del mundo.
+* Traducciones: no solamente se pueden traducir textos, sino también se puede traducir audio y hasta video con audio integrado. Es realmente sorprendente y tal vez en unos años no necesitaremos más que un traductor con IA integrada para comunicarnos con cualquier persona del mundo.
 
 ## ¿Cómo puedo probar los servicios de Azure Open IA?
 
